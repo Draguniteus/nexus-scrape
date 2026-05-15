@@ -1,0 +1,1358 @@
+{
+  "7f60ddc8-b376-4f6b-a498-adfae3857af2": {
+    "id": "7f60ddc8-b376-4f6b-a498-adfae3857af2",
+    "name": "Vladimir Putin",
+    "entity_type": "PERSON",
+    "jurisdiction": "Russia",
+    "notes": "",
+    "tags": [],
+    "risk_score": 15.0,
+    "last_screened": "2026-05-12T17:41:42.329038",
+    "last_news_check": "2026-05-12T17:41:42.329038",
+    "created_at": "2026-05-12T17:41:11.232846",
+    "cached_risk_score": {
+      "entity_id": "6b04b380-5bf2-4048-bf0c-d7fe07335178",
+      "overall_score": 15.0,
+      "confidence": 0.0,
+      "factors": [
+        {
+          "signal": "ADVERSE_MEDIA",
+          "weight": 15.0,
+          "description": "10 recent news articles found",
+          "source": "news_aggregation",
+          "raw_value": null
+        }
+      ],
+      "conflict_of_interest": false,
+      "conflict_details": null,
+      "news_articles": [
+        {
+          "id": "75bf395933bf714360b7165fd9adcd80",
+          "title": "Vladimir Putin's 'swollen face' under increasing scrutiny",
+          "description": "Vladimir Putin made a rare public appearance in Moscow on Saturday to attend a Victory Day parade, but his brief appearance sparked online health speculation",
+          "content": "Vladimir Putin was ruthlessly ridiculed over his unusually bloated appearance after the Russian president made a rare public outing in Moscow over the weekend.\nPutin, 73, appeared noticeably swollen while attending a Victory Day parade commemorating ... [2909 chars]",
+          "url": "https://www.express.co.uk/news/world/2204441/vladimir-putin-mocked-over-appearance-victory-day-parade-health-concerns-mount",
+          "image": "https://cdn.images.express.co.uk/img/dynamic/78/1200x630/6914803.jpg",
+          "publishedAt": "2026-05-12T03:35:00Z",
+          "lang": "en",
+          "source": {
+            "id": "c97ef3cad273a1993c998ca7ddcc5212",
+            "name": "Daily Express",
+            "url": "https://www.express.co.uk",
+            "country": "gb"
+          },
+          "news_source": "gnews"
+        },
+        {
+          "article_id": "53bbd040fa273a4e0fe6ac73162bd3e2",
+          "link": "https://menafn.com/1111101642/Short-Truce-Between-Russia-Ukraine-Ends-Amid-Diplomatic-Efforts",
+          "title": "Short Truce Between Russia, Ukraine Ends Amid Diplomatic Efforts",
+          "description": "(MENAFN) A brief three-day ceasefire between Russia and Ukraine, which had been proposed by US President Donald Trump, ended at 2100 GMT on Monday, according to reports.The truce, covering May 9\u201311, ...",
+          "content": "ONLY AVAILABLE IN PAID PLANS",
+          "keywords": null,
+          "creator": null,
+          "language": "english",
+          "country": [
+            "saudi arabia",
+            "israel",
+            "turkey",
+            "syria",
+            "iran",
+            "united arab emirates",
+            "lebanon",
+            "bahrain",
+            "jordan",
+            "qatar",
+            "iraq",
+            "egypt",
+            "kuwait"
+          ],
+          "category": [
+            "politics"
+          ],
+          "datatype": "news",
+          "pubDate": "2026-05-12 05:33:06",
+          "pubDateTZ": "UTC",
+          "fetched_at": "2026-05-12 10:06:57",
+          "image_url": "https://menafn.com/updates/pr/Menafn_News_Images/local_politics_1248.jpg",
+          "video_url": null,
+          "source_id": "menafn",
+          "source_name": "Menafn",
+          "source_priority": 28392,
+          "source_url": "https://menafn.com",
+          "source_icon": "https://n.bytvi.com/menafn.png",
+          "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+          "duplicate": false,
+          "news_source": "newsdata"
+        },
+        {
+          "article_id": "8824a09bded960f5fc7289490cc87aa0",
+          "link": "https://english.kyodonews.net/articles/-/75787",
+          "title": "India declines Russian LNG under sanctions, talks continue on permitted cargoes, sources say",
+          "description": "Russian President Vladimir Putin launches the first natural gas liquefaction line on a gravity-type base for the Arctic LNG-2 proj Read full story here",
+          "content": "ONLY AVAILABLE IN PAID PLANS",
+          "keywords": null,
+          "creator": [
+            "reuters"
+          ],
+          "language": "english",
+          "country": [
+            "japan"
+          ],
+          "category": [
+            "business",
+            "top"
+          ],
+          "datatype": "news",
+          "pubDate": "2026-05-12 05:30:00",
+          "pubDateTZ": "UTC",
+          "fetched_at": "2026-05-12 08:52:56",
+          "image_url": "https://english-kyodo.ismcdn.jp/mwimgs/5/0/-/img_5041bcb875aae0dab5dc6d7e8d02a6c055680.jpg",
+          "video_url": null,
+          "source_id": "kyodonews",
+          "source_name": "Kyodo News",
+          "source_priority": 869899,
+          "source_url": "https://english.kyodonews.net",
+          "source_icon": "https://n.bytvi.com/kyodonews.png",
+          "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+          "duplicate": true,
+          "news_source": "newsdata"
+        },
+        {
+          "article_id": "b17e6c7bdc32c55cb0825a9c2c731fb2",
+          "link": "https://www.digitaljournal.com/world/big-hug-or-colder-shoulder-xi-trump-talks-spotlight-contrasting-styles-expectations/article",
+          "title": "\u2018Big hug\u2019 or colder shoulder? Xi-Trump talks spotlight contrasting styles, expectations",
+          "description": "Donald Trump has said he expects a \u201cbig, fat hug\u201d from China\u2019s Xi Jinping when they meet in Beijing this week, though multiple thorny issues between the two sides could see the US president kept at arm\u2019s length. Taiwan, tariffs, rare earths and the war in Iran are among the contentious topics set to be [...] The post \u2018Big hug\u2019 or colder shoulder? Xi-Trump talks spotlight contrasting styles, expectations appeared first on Digital Journal .",
+          "content": "ONLY AVAILABLE IN PAID PLANS",
+          "keywords": [
+            "china",
+            "us",
+            "diplomacy",
+            "xi",
+            "trump"
+          ],
+          "creator": [
+            "afp"
+          ],
+          "language": "english",
+          "country": [
+            "canada"
+          ],
+          "category": [
+            "politics",
+            "top"
+          ],
+          "datatype": "news",
+          "pubDate": "2026-05-12 05:27:20",
+          "pubDateTZ": "UTC",
+          "fetched_at": "2026-05-12 05:47:45",
+          "image_url": "https://www.digitaljournal.com/wp-content/uploads/2026/05/5d556e37afd0aab42d6f02e01d01df0d20fc0646.jpg",
+          "video_url": null,
+          "source_id": "digitaljournal",
+          "source_name": "Digital Journal",
+          "source_priority": 1777494,
+          "source_url": "https://www.digitaljournal.com",
+          "source_icon": "https://n.bytvi.com/digitaljournal.png",
+          "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+          "duplicate": false,
+          "news_source": "newsdata"
+        },
+        {
+          "article_id": "acb940a5d036a5efb026fb46d1bf3fea",
+          "link": "https://www.kyivpost.com/post/75918",
+          "title": "Victory Parade in Moscow: How to Read Putin\u2019s Words?",
+          "description": "Russia\u2019s 9 May Victory Day parade sparked debate over Vladimir Putin\u2019s strength and the war in Ukraine. While critics saw the scaled-back event as evidence of Kremlin weakness and declining support, others warned against underestimating Russia\u2019s military capacity. Commentators also noted Putin\u2019s softer rhetoric toward Volodymyr Zelenskyy and growing tensions within Russia\u2019s political and economic elite.",
+          "content": "ONLY AVAILABLE IN PAID PLANS",
+          "keywords": [
+            "russia",
+            "war in ukraine",
+            "nato",
+            "putin"
+          ],
+          "creator": [
+            "eurotopics"
+          ],
+          "language": "english",
+          "country": [
+            "ukraine"
+          ],
+          "category": [
+            "politics",
+            "top"
+          ],
+          "datatype": "news",
+          "pubDate": "2026-05-12 05:19:16",
+          "pubDateTZ": "UTC",
+          "fetched_at": "2026-05-12 05:34:03",
+          "image_url": "https://static.kyivpost.com/storage/2026/05/12/53f30c8b83be314da12b45605a0e8b52.jpg?w=1200&q=90&f=jpg",
+          "video_url": null,
+          "source_id": "kyivpost",
+          "source_name": "Kyiv Post",
+          "source_priority": 21190,
+          "source_url": "https://www.kyivpost.com",
+          "source_icon": "https://n.bytvi.com/kyivpost.png",
+          "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+          "duplicate": false,
+          "news_source": "newsdata"
+        },
+        {
+          "article_id": "8e4570c82cf2e40858bee0445900ab5a",
+          "link": "https://www.thepost.co.nz/nz-news/361003193/accused-killer-joked-paramedics-hours-after-ramming-police",
+          "title": "Accused killer joked with paramedics hours after ramming police",
+          "description": "Moments after murder-accused Hayden Tasker was arrested he was abusive and later jovial, after he rammed his car into two Nelson police officers, a jury has heard.",
+          "content": "ONLY AVAILABLE IN PAID PLANS",
+          "keywords": null,
+          "creator": null,
+          "language": "english",
+          "country": [
+            "new zealand"
+          ],
+          "category": [
+            "top",
+            "crime"
+          ],
+          "datatype": "news",
+          "pubDate": "2026-05-12 05:13:49",
+          "pubDateTZ": "UTC",
+          "fetched_at": "2026-05-12 05:38:52",
+          "image_url": null,
+          "video_url": null,
+          "source_id": "thepost_nz",
+          "source_name": "The Post",
+          "source_priority": 125921,
+          "source_url": "https://www.thepost.co.nz",
+          "source_icon": "https://n.bytvi.com/thepost_nz.png",
+          "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+          "duplicate": true,
+          "news_source": "newsdata"
+        },
+        {
+          "article_id": "8e552261152506205b3f93edce94a765",
+          "link": "https://www.wionews.com/trending/flowers-hug-dinner-putin-s-rare-gesture-for-his-former-german-teacher-goes-viral-video-1778561123525",
+          "title": "Flowers, hug, dinner: Putin's rare gesture for his former German teacher goes VIRAL - VIDEO",
+          "description": "Putin reunited with his former German teacher in Moscow, greeting her with flowers and a warm hug before taking her out for dinner. The Russian president later personally escorted her to the Kremlin, showcasing a rare emotional and personal side amid global tensions.",
+          "content": "ONLY AVAILABLE IN PAID PLANS",
+          "keywords": [
+            "putin teacher meeting",
+            "putin hug",
+            "putin viral moment",
+            "putin german teacher",
+            "moscow dinner",
+            "putin flowers",
+            "putin personal moment",
+            "vladimir putin",
+            "st petersburg putin",
+            "putin emotional gesture",
+            "putin reunion",
+            "kremlin visit",
+            "russian politics",
+            "russia president",
+            "kremlin news"
+          ],
+          "creator": [
+            "navashree nandini"
+          ],
+          "language": "english",
+          "country": [
+            "india"
+          ],
+          "category": [
+            "world"
+          ],
+          "datatype": "news",
+          "pubDate": "2026-05-12 05:11:30",
+          "pubDateTZ": "UTC",
+          "fetched_at": "2026-05-12 05:38:08",
+          "image_url": "https://cdn1.wionews.com/prod/wion/images/2026/20260512/image-1778562265633.png?rect=(0,0,1200,900)",
+          "video_url": null,
+          "source_id": "wionews",
+          "source_name": "Wion",
+          "source_priority": 112977,
+          "source_url": "https://www.wionews.com",
+          "source_icon": "https://n.bytvi.com/wionews.png",
+          "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+          "duplicate": false,
+          "news_source": "newsdata"
+        },
+        {
+          "article_id": "e64367fd91e7563ccbce2c26244fbb51",
+          "link": "https://menafn.com/1111101324/Trump-Brokered-Russia-Ukraine-Ceasefire-Ends-After-Three-Days",
+          "title": "Trump-Brokered Russia-Ukraine Ceasefire Ends After Three Days",
+          "description": "(MENAFN) A short Russia-Ukraine ceasefire that was proposed by US President Donald Trump officially ended at 2100 GMT on Monday, marking the conclusion of a brief pause in hostilities tied to ...",
+          "content": "ONLY AVAILABLE IN PAID PLANS",
+          "keywords": null,
+          "creator": null,
+          "language": "english",
+          "country": [
+            "saudi arabia",
+            "israel",
+            "turkey",
+            "syria",
+            "iran",
+            "united arab emirates",
+            "lebanon",
+            "bahrain",
+            "jordan",
+            "qatar",
+            "iraq",
+            "egypt",
+            "kuwait"
+          ],
+          "category": [
+            "politics"
+          ],
+          "datatype": "news",
+          "pubDate": "2026-05-12 05:06:08",
+          "pubDateTZ": "UTC",
+          "fetched_at": "2026-05-12 10:06:57",
+          "image_url": "https://menafn.com/updates/pr/Menafn_News_Images/Local_Media_683.jpg",
+          "video_url": null,
+          "source_id": "menafn",
+          "source_name": "Menafn",
+          "source_priority": 28392,
+          "source_url": "https://menafn.com",
+          "source_icon": "https://n.bytvi.com/menafn.png",
+          "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+          "duplicate": false,
+          "news_source": "newsdata"
+        },
+        {
+          "article_id": "f801bfe3fa0cb4de75a6fd5756c0c1c0",
+          "link": "https://tass.com/world/2129535",
+          "title": "Ukraine faces military collapse this year \u2014 retired US Army officer",
+          "description": "David T. Pyne believes the EU cannot be trusted to negotiate a peace agreement ending NATO\u2019s proxy war with Russia",
+          "content": "ONLY AVAILABLE IN PAID PLANS",
+          "keywords": [
+            "ukraine crisis"
+          ],
+          "creator": [
+            "tass"
+          ],
+          "language": "english",
+          "country": [
+            "russia"
+          ],
+          "category": [
+            "world"
+          ],
+          "datatype": "news",
+          "pubDate": "2026-05-12 05:05:00",
+          "pubDateTZ": "UTC",
+          "fetched_at": "2026-05-12 06:03:03",
+          "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+          "video_url": null,
+          "source_id": "tass",
+          "source_name": "\u0422\u0430\u0441\u0441",
+          "source_priority": 5119,
+          "source_url": "https://tass.ru",
+          "source_icon": "https://n.bytvi.com/tass.png",
+          "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+          "duplicate": false,
+          "news_source": "newsdata"
+        },
+        {
+          "article_id": "ff91ceff7aba9bf79eb66e2dcd732a07",
+          "link": "https://www.intellinews.com/czech-weaponry-companies-weaken-on-prague-bourse-after-putin-hints-at-ending-war-in-ukraine-442249/",
+          "title": "Czech weaponry companies weaken on Prague bourse after Putin hints at ending war in Ukraine",
+          "description": "Shares of Czech defence companies listed on the Prague Stock Exchange weakened on the first day of trading this week.",
+          "content": "ONLY AVAILABLE IN PAID PLANS",
+          "keywords": [
+            "bne",
+            "czechia",
+            "finance",
+            "defence",
+            "px",
+            "slovakia"
+          ],
+          "creator": [
+            "albin sybera"
+          ],
+          "language": "english",
+          "country": [
+            "czech republic",
+            "latvia",
+            "united kingdom",
+            "kazakhstan",
+            "poland",
+            "hungary",
+            "kyrgyzstan",
+            "romania",
+            "azerbaijan",
+            "tajikistan",
+            "estonia",
+            "lithuania",
+            "armenia",
+            "russia",
+            "bulgaria",
+            "georgia",
+            "uzbekistan",
+            "ukraine",
+            "belarus",
+            "turkmenistan",
+            "moldova"
+          ],
+          "category": [
+            "business",
+            "top"
+          ],
+          "datatype": "news",
+          "pubDate": "2026-05-12 05:04:47",
+          "pubDateTZ": "UTC",
+          "fetched_at": "2026-05-12 09:20:25",
+          "image_url": "https://d39raawggeifpx.cloudfront.net/styles/16_9_desktop/s3/articleimages/Screenshot_2026-05-12_at_10.11.24_Cropped.png",
+          "video_url": null,
+          "source_id": "intellinews",
+          "source_name": "Bne Intellinews",
+          "source_priority": 1752677,
+          "source_url": "https://www.intellinews.com",
+          "source_icon": "https://n.bytvi.com/intellinews.png",
+          "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+          "duplicate": false,
+          "news_source": "newsdata"
+        }
+      ],
+      "calculated_at": "2026-05-12T17:41:42.329038"
+    },
+    "cached_news": [
+      {
+        "id": "75bf395933bf714360b7165fd9adcd80",
+        "title": "Vladimir Putin's 'swollen face' under increasing scrutiny",
+        "description": "Vladimir Putin made a rare public appearance in Moscow on Saturday to attend a Victory Day parade, but his brief appearance sparked online health speculation",
+        "content": "Vladimir Putin was ruthlessly ridiculed over his unusually bloated appearance after the Russian president made a rare public outing in Moscow over the weekend.\nPutin, 73, appeared noticeably swollen while attending a Victory Day parade commemorating ... [2909 chars]",
+        "url": "https://www.express.co.uk/news/world/2204441/vladimir-putin-mocked-over-appearance-victory-day-parade-health-concerns-mount",
+        "image": "https://cdn.images.express.co.uk/img/dynamic/78/1200x630/6914803.jpg",
+        "publishedAt": "2026-05-12T03:35:00Z",
+        "lang": "en",
+        "source": {
+          "id": "c97ef3cad273a1993c998ca7ddcc5212",
+          "name": "Daily Express",
+          "url": "https://www.express.co.uk",
+          "country": "gb"
+        },
+        "news_source": "gnews"
+      },
+      {
+        "article_id": "53bbd040fa273a4e0fe6ac73162bd3e2",
+        "link": "https://menafn.com/1111101642/Short-Truce-Between-Russia-Ukraine-Ends-Amid-Diplomatic-Efforts",
+        "title": "Short Truce Between Russia, Ukraine Ends Amid Diplomatic Efforts",
+        "description": "(MENAFN) A brief three-day ceasefire between Russia and Ukraine, which had been proposed by US President Donald Trump, ended at 2100 GMT on Monday, according to reports.The truce, covering May 9\u201311, ...",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": null,
+        "creator": null,
+        "language": "english",
+        "country": [
+          "saudi arabia",
+          "israel",
+          "turkey",
+          "syria",
+          "iran",
+          "united arab emirates",
+          "lebanon",
+          "bahrain",
+          "jordan",
+          "qatar",
+          "iraq",
+          "egypt",
+          "kuwait"
+        ],
+        "category": [
+          "politics"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-05-12 05:33:06",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-05-12 10:06:57",
+        "image_url": "https://menafn.com/updates/pr/Menafn_News_Images/local_politics_1248.jpg",
+        "video_url": null,
+        "source_id": "menafn",
+        "source_name": "Menafn",
+        "source_priority": 28392,
+        "source_url": "https://menafn.com",
+        "source_icon": "https://n.bytvi.com/menafn.png",
+        "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false,
+        "news_source": "newsdata"
+      },
+      {
+        "article_id": "8824a09bded960f5fc7289490cc87aa0",
+        "link": "https://english.kyodonews.net/articles/-/75787",
+        "title": "India declines Russian LNG under sanctions, talks continue on permitted cargoes, sources say",
+        "description": "Russian President Vladimir Putin launches the first natural gas liquefaction line on a gravity-type base for the Arctic LNG-2 proj Read full story here",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": null,
+        "creator": [
+          "reuters"
+        ],
+        "language": "english",
+        "country": [
+          "japan"
+        ],
+        "category": [
+          "business",
+          "top"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-05-12 05:30:00",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-05-12 08:52:56",
+        "image_url": "https://english-kyodo.ismcdn.jp/mwimgs/5/0/-/img_5041bcb875aae0dab5dc6d7e8d02a6c055680.jpg",
+        "video_url": null,
+        "source_id": "kyodonews",
+        "source_name": "Kyodo News",
+        "source_priority": 869899,
+        "source_url": "https://english.kyodonews.net",
+        "source_icon": "https://n.bytvi.com/kyodonews.png",
+        "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": true,
+        "news_source": "newsdata"
+      },
+      {
+        "article_id": "b17e6c7bdc32c55cb0825a9c2c731fb2",
+        "link": "https://www.digitaljournal.com/world/big-hug-or-colder-shoulder-xi-trump-talks-spotlight-contrasting-styles-expectations/article",
+        "title": "\u2018Big hug\u2019 or colder shoulder? Xi-Trump talks spotlight contrasting styles, expectations",
+        "description": "Donald Trump has said he expects a \u201cbig, fat hug\u201d from China\u2019s Xi Jinping when they meet in Beijing this week, though multiple thorny issues between the two sides could see the US president kept at arm\u2019s length. Taiwan, tariffs, rare earths and the war in Iran are among the contentious topics set to be [...] The post \u2018Big hug\u2019 or colder shoulder? Xi-Trump talks spotlight contrasting styles, expectations appeared first on Digital Journal .",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "china",
+          "us",
+          "diplomacy",
+          "xi",
+          "trump"
+        ],
+        "creator": [
+          "afp"
+        ],
+        "language": "english",
+        "country": [
+          "canada"
+        ],
+        "category": [
+          "politics",
+          "top"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-05-12 05:27:20",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-05-12 05:47:45",
+        "image_url": "https://www.digitaljournal.com/wp-content/uploads/2026/05/5d556e37afd0aab42d6f02e01d01df0d20fc0646.jpg",
+        "video_url": null,
+        "source_id": "digitaljournal",
+        "source_name": "Digital Journal",
+        "source_priority": 1777494,
+        "source_url": "https://www.digitaljournal.com",
+        "source_icon": "https://n.bytvi.com/digitaljournal.png",
+        "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false,
+        "news_source": "newsdata"
+      },
+      {
+        "article_id": "acb940a5d036a5efb026fb46d1bf3fea",
+        "link": "https://www.kyivpost.com/post/75918",
+        "title": "Victory Parade in Moscow: How to Read Putin\u2019s Words?",
+        "description": "Russia\u2019s 9 May Victory Day parade sparked debate over Vladimir Putin\u2019s strength and the war in Ukraine. While critics saw the scaled-back event as evidence of Kremlin weakness and declining support, others warned against underestimating Russia\u2019s military capacity. Commentators also noted Putin\u2019s softer rhetoric toward Volodymyr Zelenskyy and growing tensions within Russia\u2019s political and economic elite.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "russia",
+          "war in ukraine",
+          "nato",
+          "putin"
+        ],
+        "creator": [
+          "eurotopics"
+        ],
+        "language": "english",
+        "country": [
+          "ukraine"
+        ],
+        "category": [
+          "politics",
+          "top"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-05-12 05:19:16",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-05-12 05:34:03",
+        "image_url": "https://static.kyivpost.com/storage/2026/05/12/53f30c8b83be314da12b45605a0e8b52.jpg?w=1200&q=90&f=jpg",
+        "video_url": null,
+        "source_id": "kyivpost",
+        "source_name": "Kyiv Post",
+        "source_priority": 21190,
+        "source_url": "https://www.kyivpost.com",
+        "source_icon": "https://n.bytvi.com/kyivpost.png",
+        "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false,
+        "news_source": "newsdata"
+      },
+      {
+        "article_id": "8e4570c82cf2e40858bee0445900ab5a",
+        "link": "https://www.thepost.co.nz/nz-news/361003193/accused-killer-joked-paramedics-hours-after-ramming-police",
+        "title": "Accused killer joked with paramedics hours after ramming police",
+        "description": "Moments after murder-accused Hayden Tasker was arrested he was abusive and later jovial, after he rammed his car into two Nelson police officers, a jury has heard.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": null,
+        "creator": null,
+        "language": "english",
+        "country": [
+          "new zealand"
+        ],
+        "category": [
+          "top",
+          "crime"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-05-12 05:13:49",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-05-12 05:38:52",
+        "image_url": null,
+        "video_url": null,
+        "source_id": "thepost_nz",
+        "source_name": "The Post",
+        "source_priority": 125921,
+        "source_url": "https://www.thepost.co.nz",
+        "source_icon": "https://n.bytvi.com/thepost_nz.png",
+        "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": true,
+        "news_source": "newsdata"
+      },
+      {
+        "article_id": "8e552261152506205b3f93edce94a765",
+        "link": "https://www.wionews.com/trending/flowers-hug-dinner-putin-s-rare-gesture-for-his-former-german-teacher-goes-viral-video-1778561123525",
+        "title": "Flowers, hug, dinner: Putin's rare gesture for his former German teacher goes VIRAL - VIDEO",
+        "description": "Putin reunited with his former German teacher in Moscow, greeting her with flowers and a warm hug before taking her out for dinner. The Russian president later personally escorted her to the Kremlin, showcasing a rare emotional and personal side amid global tensions.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "putin teacher meeting",
+          "putin hug",
+          "putin viral moment",
+          "putin german teacher",
+          "moscow dinner",
+          "putin flowers",
+          "putin personal moment",
+          "vladimir putin",
+          "st petersburg putin",
+          "putin emotional gesture",
+          "putin reunion",
+          "kremlin visit",
+          "russian politics",
+          "russia president",
+          "kremlin news"
+        ],
+        "creator": [
+          "navashree nandini"
+        ],
+        "language": "english",
+        "country": [
+          "india"
+        ],
+        "category": [
+          "world"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-05-12 05:11:30",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-05-12 05:38:08",
+        "image_url": "https://cdn1.wionews.com/prod/wion/images/2026/20260512/image-1778562265633.png?rect=(0,0,1200,900)",
+        "video_url": null,
+        "source_id": "wionews",
+        "source_name": "Wion",
+        "source_priority": 112977,
+        "source_url": "https://www.wionews.com",
+        "source_icon": "https://n.bytvi.com/wionews.png",
+        "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false,
+        "news_source": "newsdata"
+      },
+      {
+        "article_id": "e64367fd91e7563ccbce2c26244fbb51",
+        "link": "https://menafn.com/1111101324/Trump-Brokered-Russia-Ukraine-Ceasefire-Ends-After-Three-Days",
+        "title": "Trump-Brokered Russia-Ukraine Ceasefire Ends After Three Days",
+        "description": "(MENAFN) A short Russia-Ukraine ceasefire that was proposed by US President Donald Trump officially ended at 2100 GMT on Monday, marking the conclusion of a brief pause in hostilities tied to ...",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": null,
+        "creator": null,
+        "language": "english",
+        "country": [
+          "saudi arabia",
+          "israel",
+          "turkey",
+          "syria",
+          "iran",
+          "united arab emirates",
+          "lebanon",
+          "bahrain",
+          "jordan",
+          "qatar",
+          "iraq",
+          "egypt",
+          "kuwait"
+        ],
+        "category": [
+          "politics"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-05-12 05:06:08",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-05-12 10:06:57",
+        "image_url": "https://menafn.com/updates/pr/Menafn_News_Images/Local_Media_683.jpg",
+        "video_url": null,
+        "source_id": "menafn",
+        "source_name": "Menafn",
+        "source_priority": 28392,
+        "source_url": "https://menafn.com",
+        "source_icon": "https://n.bytvi.com/menafn.png",
+        "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false,
+        "news_source": "newsdata"
+      },
+      {
+        "article_id": "f801bfe3fa0cb4de75a6fd5756c0c1c0",
+        "link": "https://tass.com/world/2129535",
+        "title": "Ukraine faces military collapse this year \u2014 retired US Army officer",
+        "description": "David T. Pyne believes the EU cannot be trusted to negotiate a peace agreement ending NATO\u2019s proxy war with Russia",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "ukraine crisis"
+        ],
+        "creator": [
+          "tass"
+        ],
+        "language": "english",
+        "country": [
+          "russia"
+        ],
+        "category": [
+          "world"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-05-12 05:05:00",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-05-12 06:03:03",
+        "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "video_url": null,
+        "source_id": "tass",
+        "source_name": "\u0422\u0430\u0441\u0441",
+        "source_priority": 5119,
+        "source_url": "https://tass.ru",
+        "source_icon": "https://n.bytvi.com/tass.png",
+        "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false,
+        "news_source": "newsdata"
+      },
+      {
+        "article_id": "ff91ceff7aba9bf79eb66e2dcd732a07",
+        "link": "https://www.intellinews.com/czech-weaponry-companies-weaken-on-prague-bourse-after-putin-hints-at-ending-war-in-ukraine-442249/",
+        "title": "Czech weaponry companies weaken on Prague bourse after Putin hints at ending war in Ukraine",
+        "description": "Shares of Czech defence companies listed on the Prague Stock Exchange weakened on the first day of trading this week.",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "bne",
+          "czechia",
+          "finance",
+          "defence",
+          "px",
+          "slovakia"
+        ],
+        "creator": [
+          "albin sybera"
+        ],
+        "language": "english",
+        "country": [
+          "czech republic",
+          "latvia",
+          "united kingdom",
+          "kazakhstan",
+          "poland",
+          "hungary",
+          "kyrgyzstan",
+          "romania",
+          "azerbaijan",
+          "tajikistan",
+          "estonia",
+          "lithuania",
+          "armenia",
+          "russia",
+          "bulgaria",
+          "georgia",
+          "uzbekistan",
+          "ukraine",
+          "belarus",
+          "turkmenistan",
+          "moldova"
+        ],
+        "category": [
+          "business",
+          "top"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-05-12 05:04:47",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-05-12 09:20:25",
+        "image_url": "https://d39raawggeifpx.cloudfront.net/styles/16_9_desktop/s3/articleimages/Screenshot_2026-05-12_at_10.11.24_Cropped.png",
+        "video_url": null,
+        "source_id": "intellinews",
+        "source_name": "Bne Intellinews",
+        "source_priority": 1752677,
+        "source_url": "https://www.intellinews.com",
+        "source_icon": "https://n.bytvi.com/intellinews.png",
+        "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false,
+        "news_source": "newsdata"
+      }
+    ],
+    "alert_on_sanctions": true,
+    "alert_on_news": true,
+    "alert_webhook_url": null
+  },
+  "1e603299-a084-46fb-8c7c-4103de8470a0": {
+    "id": "1e603299-a084-46fb-8c7c-4103de8470a0",
+    "name": "Donald Trump",
+    "entity_type": "PERSON",
+    "jurisdiction": "USA",
+    "notes": "",
+    "tags": [],
+    "risk_score": 15.0,
+    "last_screened": "2026-05-12T18:02:39.825489",
+    "last_news_check": "2026-05-12T18:02:39.825489",
+    "created_at": "2026-05-12T18:02:08.628958",
+    "cached_risk_score": {
+      "entity_id": "a11bb922-a473-4fb8-aa48-a07e25265f10",
+      "overall_score": 15.0,
+      "confidence": 0.0,
+      "factors": [
+        {
+          "signal": "ADVERSE_MEDIA",
+          "weight": 15.0,
+          "description": "10 recent news articles found",
+          "source": "news_aggregation",
+          "raw_value": null
+        }
+      ],
+      "conflict_of_interest": false,
+      "conflict_details": null,
+      "news_articles": [
+        {
+          "id": "6f1d4c50533326606f541b7ebcd9a0b0",
+          "title": "Trump and Xi appear intent on keeping deep differences over Iran war from overshadowing China summit",
+          "description": "The White House has set low expectations to change China's stance on Iran ahead of President Donald Trump's trip to the country. (AP photo)",
+          "content": "WASHINGTON \u2014 President Donald Trump is set to leave Tuesday for Beijing to meet with President Xi Jinping after weeks of trying, and failing, to persuade the Chinese government to use its considerable leverage to prod Iran to agree to U.S. terms to e... [7021 chars]",
+          "url": "https://www.wltx.com/article/news/nation-world/trump-xi-jinping-beijing-china/507-6abe3a7f-9b81-42c3-9ae8-a69950a1a0e1",
+          "image": "https://media.wltx.com/assets/CCT/images/d73962b3-c93d-440f-b5c0-f59d2dcb85fb/20260512T085007/d73962b3-c93d-440f-b5c0-f59d2dcb85fb_1140x641.jpg",
+          "publishedAt": "2026-05-12T05:51:00Z",
+          "lang": "en",
+          "source": {
+            "id": "61d62f51b5a60b70cd06e36b5dc14e85",
+            "name": "WLTX.com",
+            "url": "https://www.wltx.com",
+            "country": "us"
+          },
+          "news_source": "gnews"
+        },
+        {
+          "id": "1846a674ded03d8795ba743504cbfb48",
+          "title": "Trump, Xi appear intent on keeping deep differences over Iran war from overshadowing China summit",
+          "description": "US News: WASHINGTON: President Donald Trump on Tuesday is set to leave for Beijing to meet with President Xi Jinping after weeks of trying, and failing, to per.",
+          "content": "Photo credit: ANI\nWASHINGTON: President Donald Trump on Tuesday is set to leave for Beijing to meet with President Xi Jinping after weeks of trying, and failing, to persuade the Chinese government to use its considerable leverage to prod Iran to agre... [6614 chars]",
+          "url": "https://timesofindia.indiatimes.com/world/us/trump-xi-appear-intent-on-keeping-deep-differences-over-iran-war-from-overshadowing-china-summit/articleshow/131029321.cms",
+          "image": "https://static.toiimg.com/thumb/msid-131029620,width-1280,height-720,imgsize-20550,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+          "publishedAt": "2026-05-12T05:48:00Z",
+          "lang": "en",
+          "source": {
+            "id": "9a9a0fb79c70bbf499d39baca94921ae",
+            "name": "Times of India",
+            "url": "https://timesofindia.indiatimes.com",
+            "country": "in"
+          },
+          "news_source": "gnews"
+        },
+        {
+          "id": "a8b19abf69530e5af603d5ae7dc470fa",
+          "title": "Trump brushes aside Taiwan concerns ahead of Xi meet",
+          "description": "WASHINGTON (UNITED STATES) - President Donald Trump said Monday he was ready to discuss US arms sales to Taiwan during his visit this week to Beijing, as he suggested his personal chemistry with counterpart Xi Jinping would prevent a Chinese invasion of the island.",
+          "content": "WASHINGTON (UNITED STATES) - President Donald Trump said Monday he was ready to discuss US arms sales to Taiwan during his visit this week to Beijing, as he suggested his personal chemistry with counterpart Xi Jinping would prevent a Chinese invasion... [4296 chars]",
+          "url": "https://www.bangkokpost.com/world/3253819/trump-brushes-aside-taiwan-concerns-ahead-of-xi-meet",
+          "image": "https://static.bangkokpost.com/media/content/20260512/c1_6085939_700.jpg",
+          "publishedAt": "2026-05-12T05:45:00Z",
+          "lang": "en",
+          "source": {
+            "id": "91120a92e0d24e24fbffb6d0affabfe6",
+            "name": "Bangkok Post",
+            "url": "https://www.bangkokpost.com",
+            "country": "th"
+          },
+          "news_source": "gnews"
+        },
+        {
+          "id": "3c59c306e66b606b82692b7c32992310",
+          "title": "Gold Rises To \u20b91,54,243, Silver Hits \u20b92,82,755 Due To Global Uncertainty After Trump Rejects Iran's Peace Deal",
+          "description": "Precious metals gained up to 1 percent on Tuesday as global uncertainty intensified. On the MCX, gold futures reached an intraday high of Rupees 1,54,243, while silver touched Rupees 2,82,755. Prices were bolstered by safe-haven demand after U.S. President Donald Trump rejected Iran",
+          "content": "Mumbai: Gold and silver prices traded higher on Tuesday, with both precious metals witnessing gains of up to 1 per cent amid rising global uncertainty. On the Multi Commodity Exchange (MCX), gold futures (June 5) opened at Rs 1,53,999 per 10 grams, u... [1875 chars]",
+          "url": "https://www.freepressjournal.in/business/gold-rises-to-154243-silver-hits-282755-due-to-global-uncertainty-after-trump-rejects-irans-peace-deal",
+          "image": "https://media.assettype.com/freepressjournal/2026-05-12/ij2jn6pt/Silver-Gold-1.jpg",
+          "publishedAt": "2026-05-12T05:44:54Z",
+          "lang": "en",
+          "source": {
+            "id": "7eeaf9a839918543cc708f2d331c3be4",
+            "name": "Free Press Journal",
+            "url": "https://www.freepressjournal.in",
+            "country": "in"
+          },
+          "news_source": "gnews"
+        },
+        {
+          "id": "3afc632f5069914e2468a190c8dfdfb0",
+          "title": "Donald Trump is set to land in China for historic talks - and he's bringing an old friend",
+          "description": "The US president is due in Beijing on Thursday for a two-day summit with Xi Jinping.",
+          "content": "in brief\nDonald Trump will meet with Xi Jinping to discuss Iran, Taiwan, technology, and arms sales during a two-day visit.\nThe US entourage will include tech leaders as the \"bromance\" between Trump and Elon Musk resumes.\nUnited States President Dona... [6325 chars]",
+          "url": "https://www.sbs.com.au/news/article/donald-trump-xi-jinping-beijing-china-meeting-elon-musk/fy1md8z5p",
+          "image": "https://assets.sbs.com.au/dims4/default/fce15bf/2147483647/strip/true/crop/2985x1679+0+13/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F4f%2Fe4%2F3e6b4c3143d09f8127656807d040%2Fgettyimages-2244103334.jpg",
+          "publishedAt": "2026-05-12T05:42:51Z",
+          "lang": "en",
+          "source": {
+            "id": "94466d37d8c67a438250646866df36df",
+            "name": "SBS Australia",
+            "url": "https://www.sbs.com.au",
+            "country": "au"
+          },
+          "news_source": "gnews"
+        },
+        {
+          "id": "7c850f31694be170e9a221fe8e2f6bb1",
+          "title": "Trump hails Vance and Rubio White House a \u2018dream team\u2019 - but denies endorsement",
+          "description": "Donald Trump has said his vice president JD Vance and secretary of state Marco Rubio would be a \u201cdream team\u201d for the White House.",
+          "content": "But the US president did not make clear who he would prefer as a possible successor and to run for the top job.\nHe also made clear it did not mean \u201cyou have my endorsement under any circumstance\u201d.\nMr Trump made his remarks after he invited guests at ... [1496 chars]",
+          "url": "https://www.independent.ie/world-news/north-america/trump-hails-vance-and-rubio-white-house-a-dream-team-but-denies-endorsement/a669270481.html",
+          "image": "https://focus.independent.ie/thumbor/5TUnikflUo9TOZ4-CriCxxhRX60=/0x0:3237x2158/629x0/prod-mh-ireland/3e80a4a6-ef59-4c79-af3d-441bca02bbb0/39e003a6-de08-45ae-ae49-cc85304c28b5/3e80a4a6-ef59-4c79-af3d-441bca02bbb0.jpg",
+          "publishedAt": "2026-05-12T05:39:12Z",
+          "lang": "en",
+          "source": {
+            "id": "ead461b236347a41a0e3561761126583",
+            "name": "Independent.ie",
+            "url": "https://www.independent.ie",
+            "country": "ie"
+          },
+          "news_source": "gnews"
+        },
+        {
+          "id": "c450b0b6ec2a524c7cd157f8bac30c22",
+          "title": "Royal expert applauds King Charles\u2019 diplomatic approach",
+          "description": "King Charles wom praise for the way he has handled international diplomacy, with a royal expert saying the monarch has been sending subtle but clear messages to US President Donald Trump during his...",
+          "content": "King Charles wom praise for the way he has handled international diplomacy, with a royal expert saying the monarch has been sending subtle but clear messages to US President Donald Trump during his recent visit to the US.\nSpeaking with The Mirror, ro... [1237 chars]",
+          "url": "https://www.thenews.com.pk/latest/1402266-royal-expert-applauds-king-charles-diplomatic-approach",
+          "image": "https://www.thenews.com.pk/assets/uploads/2026-05-12/1402266_103156_updates.jpg",
+          "publishedAt": "2026-05-12T05:31:00Z",
+          "lang": "en",
+          "source": {
+            "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+            "name": "The News International",
+            "url": "https://www.thenews.com.pk",
+            "country": "pk"
+          },
+          "news_source": "gnews"
+        },
+        {
+          "id": "bc21736a041ca2a4fdfeb9762752fc29",
+          "title": "Trump and China's Xi set for talks spanning Iran, nuclear trade and AI",
+          "description": "U.S. President Donald Trump and Chinese President Xi Jinping are set to discuss Iran, Taiwan, artificial intelligence and nuclear weapons as they weigh extending a critical minerals deal, according to U.S. officials \u200cpreviewing Trump's two-day visit to China this week. The leaders of the world's two largest economies will hold\u2026",
+          "content": "U.S. President Donald Trump and Chinese President Xi Jinping are set to discuss Iran, Taiwan, artificial intelligence and nuclear weapons as they weigh extending a critical minerals deal, according to U.S. officials \u200cpreviewing Trump's two-day visit ... [3973 chars]",
+          "url": "https://japantoday.com/category/world/trump-and-china's-xi-set-for-talks-spanning-iran-nuclear-trade-and-ai3",
+          "image": "https://media.japantoday.com/img/store/7f/95/96e033fe13ad4ab0259af0b726df655bb28e/tag-reuters/_w1700.jpeg",
+          "publishedAt": "2026-05-12T05:30:27Z",
+          "lang": "en",
+          "source": {
+            "id": "11d4381a1e8f7aca7628d0319a52a040",
+            "name": "Japan Today",
+            "url": "https://japantoday.com",
+            "country": "jp"
+          },
+          "news_source": "gnews"
+        },
+        {
+          "id": "d9ce5ff36ce331d3d60a3e579df6bde7",
+          "title": "Trump to undergo annual physical examination May 26: White House",
+          "description": "US President Donald Trump will undergo his annual physical examination on May 26 at Walter Reed National Military Medical Center, the White House announced Monday.",
+          "content": "US President Donald Trump will undergo his annual physical examination on May 26 at Walter Reed National Military Medical Center, the White House announced Monday.\n\"This will include the president\u2019s routine annual dental and medical assessments as pa... [1299 chars]",
+          "url": "https://www.nation.com.pk/12-May-2026/trump-undergo-annual-physical-examination-may-26-white-house",
+          "image": "https://www.nation.com.pk/digital_images/large/2026-05-12/trump-undergo-annual-physical-examination-may-26-white-house-1778563744-3452.jpg",
+          "publishedAt": "2026-05-12T05:29:11Z",
+          "lang": "en",
+          "source": {
+            "id": "a3391c15eb1d3136f9b9dd080940d0e8",
+            "name": "The Nation",
+            "url": "https://www.nation.com.pk",
+            "country": "pk"
+          },
+          "news_source": "gnews"
+        },
+        {
+          "article_id": "860dcdc9be31e9eacf9ccb8a841182d7",
+          "link": "https://sundayguardianlive.com/world/us-israel-iran-war-news-live-update-israeli-airstrikes-kill-six-in-southern-lebanon-amid-ceasefire-violations-191263/",
+          "title": "US-Israel-Iran War News Live Update: Israeli Airstrikes Kill Six in Southern Lebanon Amid Ceasefire Violations",
+          "description": "Israeli strikes in southern Lebanon and rising US-Iran tensions have intensified fears of a wider Middle East war, disrupting global markets and maritime security. The post US-Israel-Iran War News Live Update: Israeli Airstrikes Kill Six in Southern Lebanon Amid Ceasefire Violations appeared first on The Sunday Guardian .",
+          "content": "ONLY AVAILABLE IN PAID PLANS",
+          "keywords": [
+            "strait of hormuz crisis",
+            "lebanon airstrikes",
+            "israel iran conflict",
+            "hezbollah israel clash",
+            "us-iran war tensions",
+            "israel-iran conflict",
+            "homepage-top-5-stories-pos-1"
+          ],
+          "creator": [
+            "nisha srivastava"
+          ],
+          "language": "english",
+          "country": [
+            "india"
+          ],
+          "category": [
+            "politics",
+            "top",
+            "crime"
+          ],
+          "datatype": "news",
+          "pubDate": "2026-05-12 06:01:13",
+          "pubDateTZ": "UTC",
+          "fetched_at": "2026-05-12 06:35:47",
+          "image_url": "https://sundayguardianlive.com/wp-content/uploads/2026/05/us-isreal-iran-war-latest-update.jpg",
+          "video_url": null,
+          "source_id": "thesundayguardian",
+          "source_name": "The Sunday Guardian",
+          "source_priority": 37169,
+          "source_url": "https://sundayguardianlive.com",
+          "source_icon": "https://n.bytvi.com/thesundayguardian.png",
+          "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+          "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+          "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+          "duplicate": false,
+          "news_source": "newsdata"
+        }
+      ],
+      "calculated_at": "2026-05-12T18:02:39.825489"
+    },
+    "cached_news": [
+      {
+        "id": "6f1d4c50533326606f541b7ebcd9a0b0",
+        "title": "Trump and Xi appear intent on keeping deep differences over Iran war from overshadowing China summit",
+        "description": "The White House has set low expectations to change China's stance on Iran ahead of President Donald Trump's trip to the country. (AP photo)",
+        "content": "WASHINGTON \u2014 President Donald Trump is set to leave Tuesday for Beijing to meet with President Xi Jinping after weeks of trying, and failing, to persuade the Chinese government to use its considerable leverage to prod Iran to agree to U.S. terms to e... [7021 chars]",
+        "url": "https://www.wltx.com/article/news/nation-world/trump-xi-jinping-beijing-china/507-6abe3a7f-9b81-42c3-9ae8-a69950a1a0e1",
+        "image": "https://media.wltx.com/assets/CCT/images/d73962b3-c93d-440f-b5c0-f59d2dcb85fb/20260512T085007/d73962b3-c93d-440f-b5c0-f59d2dcb85fb_1140x641.jpg",
+        "publishedAt": "2026-05-12T05:51:00Z",
+        "lang": "en",
+        "source": {
+          "id": "61d62f51b5a60b70cd06e36b5dc14e85",
+          "name": "WLTX.com",
+          "url": "https://www.wltx.com",
+          "country": "us"
+        },
+        "news_source": "gnews"
+      },
+      {
+        "id": "1846a674ded03d8795ba743504cbfb48",
+        "title": "Trump, Xi appear intent on keeping deep differences over Iran war from overshadowing China summit",
+        "description": "US News: WASHINGTON: President Donald Trump on Tuesday is set to leave for Beijing to meet with President Xi Jinping after weeks of trying, and failing, to per.",
+        "content": "Photo credit: ANI\nWASHINGTON: President Donald Trump on Tuesday is set to leave for Beijing to meet with President Xi Jinping after weeks of trying, and failing, to persuade the Chinese government to use its considerable leverage to prod Iran to agre... [6614 chars]",
+        "url": "https://timesofindia.indiatimes.com/world/us/trump-xi-appear-intent-on-keeping-deep-differences-over-iran-war-from-overshadowing-china-summit/articleshow/131029321.cms",
+        "image": "https://static.toiimg.com/thumb/msid-131029620,width-1280,height-720,imgsize-20550,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-05-12T05:48:00Z",
+        "lang": "en",
+        "source": {
+          "id": "9a9a0fb79c70bbf499d39baca94921ae",
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com",
+          "country": "in"
+        },
+        "news_source": "gnews"
+      },
+      {
+        "id": "a8b19abf69530e5af603d5ae7dc470fa",
+        "title": "Trump brushes aside Taiwan concerns ahead of Xi meet",
+        "description": "WASHINGTON (UNITED STATES) - President Donald Trump said Monday he was ready to discuss US arms sales to Taiwan during his visit this week to Beijing, as he suggested his personal chemistry with counterpart Xi Jinping would prevent a Chinese invasion of the island.",
+        "content": "WASHINGTON (UNITED STATES) - President Donald Trump said Monday he was ready to discuss US arms sales to Taiwan during his visit this week to Beijing, as he suggested his personal chemistry with counterpart Xi Jinping would prevent a Chinese invasion... [4296 chars]",
+        "url": "https://www.bangkokpost.com/world/3253819/trump-brushes-aside-taiwan-concerns-ahead-of-xi-meet",
+        "image": "https://static.bangkokpost.com/media/content/20260512/c1_6085939_700.jpg",
+        "publishedAt": "2026-05-12T05:45:00Z",
+        "lang": "en",
+        "source": {
+          "id": "91120a92e0d24e24fbffb6d0affabfe6",
+          "name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com",
+          "country": "th"
+        },
+        "news_source": "gnews"
+      },
+      {
+        "id": "3c59c306e66b606b82692b7c32992310",
+        "title": "Gold Rises To \u20b91,54,243, Silver Hits \u20b92,82,755 Due To Global Uncertainty After Trump Rejects Iran's Peace Deal",
+        "description": "Precious metals gained up to 1 percent on Tuesday as global uncertainty intensified. On the MCX, gold futures reached an intraday high of Rupees 1,54,243, while silver touched Rupees 2,82,755. Prices were bolstered by safe-haven demand after U.S. President Donald Trump rejected Iran",
+        "content": "Mumbai: Gold and silver prices traded higher on Tuesday, with both precious metals witnessing gains of up to 1 per cent amid rising global uncertainty. On the Multi Commodity Exchange (MCX), gold futures (June 5) opened at Rs 1,53,999 per 10 grams, u... [1875 chars]",
+        "url": "https://www.freepressjournal.in/business/gold-rises-to-154243-silver-hits-282755-due-to-global-uncertainty-after-trump-rejects-irans-peace-deal",
+        "image": "https://media.assettype.com/freepressjournal/2026-05-12/ij2jn6pt/Silver-Gold-1.jpg",
+        "publishedAt": "2026-05-12T05:44:54Z",
+        "lang": "en",
+        "source": {
+          "id": "7eeaf9a839918543cc708f2d331c3be4",
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in",
+          "country": "in"
+        },
+        "news_source": "gnews"
+      },
+      {
+        "id": "3afc632f5069914e2468a190c8dfdfb0",
+        "title": "Donald Trump is set to land in China for historic talks - and he's bringing an old friend",
+        "description": "The US president is due in Beijing on Thursday for a two-day summit with Xi Jinping.",
+        "content": "in brief\nDonald Trump will meet with Xi Jinping to discuss Iran, Taiwan, technology, and arms sales during a two-day visit.\nThe US entourage will include tech leaders as the \"bromance\" between Trump and Elon Musk resumes.\nUnited States President Dona... [6325 chars]",
+        "url": "https://www.sbs.com.au/news/article/donald-trump-xi-jinping-beijing-china-meeting-elon-musk/fy1md8z5p",
+        "image": "https://assets.sbs.com.au/dims4/default/fce15bf/2147483647/strip/true/crop/2985x1679+0+13/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F4f%2Fe4%2F3e6b4c3143d09f8127656807d040%2Fgettyimages-2244103334.jpg",
+        "publishedAt": "2026-05-12T05:42:51Z",
+        "lang": "en",
+        "source": {
+          "id": "94466d37d8c67a438250646866df36df",
+          "name": "SBS Australia",
+          "url": "https://www.sbs.com.au",
+          "country": "au"
+        },
+        "news_source": "gnews"
+      },
+      {
+        "id": "7c850f31694be170e9a221fe8e2f6bb1",
+        "title": "Trump hails Vance and Rubio White House a \u2018dream team\u2019 - but denies endorsement",
+        "description": "Donald Trump has said his vice president JD Vance and secretary of state Marco Rubio would be a \u201cdream team\u201d for the White House.",
+        "content": "But the US president did not make clear who he would prefer as a possible successor and to run for the top job.\nHe also made clear it did not mean \u201cyou have my endorsement under any circumstance\u201d.\nMr Trump made his remarks after he invited guests at ... [1496 chars]",
+        "url": "https://www.independent.ie/world-news/north-america/trump-hails-vance-and-rubio-white-house-a-dream-team-but-denies-endorsement/a669270481.html",
+        "image": "https://focus.independent.ie/thumbor/5TUnikflUo9TOZ4-CriCxxhRX60=/0x0:3237x2158/629x0/prod-mh-ireland/3e80a4a6-ef59-4c79-af3d-441bca02bbb0/39e003a6-de08-45ae-ae49-cc85304c28b5/3e80a4a6-ef59-4c79-af3d-441bca02bbb0.jpg",
+        "publishedAt": "2026-05-12T05:39:12Z",
+        "lang": "en",
+        "source": {
+          "id": "ead461b236347a41a0e3561761126583",
+          "name": "Independent.ie",
+          "url": "https://www.independent.ie",
+          "country": "ie"
+        },
+        "news_source": "gnews"
+      },
+      {
+        "id": "c450b0b6ec2a524c7cd157f8bac30c22",
+        "title": "Royal expert applauds King Charles\u2019 diplomatic approach",
+        "description": "King Charles wom praise for the way he has handled international diplomacy, with a royal expert saying the monarch has been sending subtle but clear messages to US President Donald Trump during his...",
+        "content": "King Charles wom praise for the way he has handled international diplomacy, with a royal expert saying the monarch has been sending subtle but clear messages to US President Donald Trump during his recent visit to the US.\nSpeaking with The Mirror, ro... [1237 chars]",
+        "url": "https://www.thenews.com.pk/latest/1402266-royal-expert-applauds-king-charles-diplomatic-approach",
+        "image": "https://www.thenews.com.pk/assets/uploads/2026-05-12/1402266_103156_updates.jpg",
+        "publishedAt": "2026-05-12T05:31:00Z",
+        "lang": "en",
+        "source": {
+          "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+          "name": "The News International",
+          "url": "https://www.thenews.com.pk",
+          "country": "pk"
+        },
+        "news_source": "gnews"
+      },
+      {
+        "id": "bc21736a041ca2a4fdfeb9762752fc29",
+        "title": "Trump and China's Xi set for talks spanning Iran, nuclear trade and AI",
+        "description": "U.S. President Donald Trump and Chinese President Xi Jinping are set to discuss Iran, Taiwan, artificial intelligence and nuclear weapons as they weigh extending a critical minerals deal, according to U.S. officials \u200cpreviewing Trump's two-day visit to China this week. The leaders of the world's two largest economies will hold\u2026",
+        "content": "U.S. President Donald Trump and Chinese President Xi Jinping are set to discuss Iran, Taiwan, artificial intelligence and nuclear weapons as they weigh extending a critical minerals deal, according to U.S. officials \u200cpreviewing Trump's two-day visit ... [3973 chars]",
+        "url": "https://japantoday.com/category/world/trump-and-china's-xi-set-for-talks-spanning-iran-nuclear-trade-and-ai3",
+        "image": "https://media.japantoday.com/img/store/7f/95/96e033fe13ad4ab0259af0b726df655bb28e/tag-reuters/_w1700.jpeg",
+        "publishedAt": "2026-05-12T05:30:27Z",
+        "lang": "en",
+        "source": {
+          "id": "11d4381a1e8f7aca7628d0319a52a040",
+          "name": "Japan Today",
+          "url": "https://japantoday.com",
+          "country": "jp"
+        },
+        "news_source": "gnews"
+      },
+      {
+        "id": "d9ce5ff36ce331d3d60a3e579df6bde7",
+        "title": "Trump to undergo annual physical examination May 26: White House",
+        "description": "US President Donald Trump will undergo his annual physical examination on May 26 at Walter Reed National Military Medical Center, the White House announced Monday.",
+        "content": "US President Donald Trump will undergo his annual physical examination on May 26 at Walter Reed National Military Medical Center, the White House announced Monday.\n\"This will include the president\u2019s routine annual dental and medical assessments as pa... [1299 chars]",
+        "url": "https://www.nation.com.pk/12-May-2026/trump-undergo-annual-physical-examination-may-26-white-house",
+        "image": "https://www.nation.com.pk/digital_images/large/2026-05-12/trump-undergo-annual-physical-examination-may-26-white-house-1778563744-3452.jpg",
+        "publishedAt": "2026-05-12T05:29:11Z",
+        "lang": "en",
+        "source": {
+          "id": "a3391c15eb1d3136f9b9dd080940d0e8",
+          "name": "The Nation",
+          "url": "https://www.nation.com.pk",
+          "country": "pk"
+        },
+        "news_source": "gnews"
+      },
+      {
+        "article_id": "860dcdc9be31e9eacf9ccb8a841182d7",
+        "link": "https://sundayguardianlive.com/world/us-israel-iran-war-news-live-update-israeli-airstrikes-kill-six-in-southern-lebanon-amid-ceasefire-violations-191263/",
+        "title": "US-Israel-Iran War News Live Update: Israeli Airstrikes Kill Six in Southern Lebanon Amid Ceasefire Violations",
+        "description": "Israeli strikes in southern Lebanon and rising US-Iran tensions have intensified fears of a wider Middle East war, disrupting global markets and maritime security. The post US-Israel-Iran War News Live Update: Israeli Airstrikes Kill Six in Southern Lebanon Amid Ceasefire Violations appeared first on The Sunday Guardian .",
+        "content": "ONLY AVAILABLE IN PAID PLANS",
+        "keywords": [
+          "strait of hormuz crisis",
+          "lebanon airstrikes",
+          "israel iran conflict",
+          "hezbollah israel clash",
+          "us-iran war tensions",
+          "israel-iran conflict",
+          "homepage-top-5-stories-pos-1"
+        ],
+        "creator": [
+          "nisha srivastava"
+        ],
+        "language": "english",
+        "country": [
+          "india"
+        ],
+        "category": [
+          "politics",
+          "top",
+          "crime"
+        ],
+        "datatype": "news",
+        "pubDate": "2026-05-12 06:01:13",
+        "pubDateTZ": "UTC",
+        "fetched_at": "2026-05-12 06:35:47",
+        "image_url": "https://sundayguardianlive.com/wp-content/uploads/2026/05/us-isreal-iran-war-latest-update.jpg",
+        "video_url": null,
+        "source_id": "thesundayguardian",
+        "source_name": "The Sunday Guardian",
+        "source_priority": 37169,
+        "source_url": "https://sundayguardianlive.com",
+        "source_icon": "https://n.bytvi.com/thesundayguardian.png",
+        "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+        "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+        "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+        "duplicate": false,
+        "news_source": "newsdata"
+      }
+    ],
+    "alert_on_sanctions": true,
+    "alert_on_news": true,
+    "alert_webhook_url": null
+  },
+  "57555130-3191-47ef-97a7-9247302fe77d": {
+    "id": "57555130-3191-47ef-97a7-9247302fe77d",
+    "name": "Gazprom",
+    "entity_type": "COMPANY",
+    "jurisdiction": "Russia",
+    "notes": "",
+    "tags": [],
+    "risk_score": 0.0,
+    "last_screened": "2026-05-12T18:03:10.461316",
+    "last_news_check": "2026-05-12T18:03:10.461316",
+    "created_at": "2026-05-12T18:02:39.999389",
+    "cached_risk_score": {
+      "entity_id": "819b13aa-e3d8-40f2-aa8d-11d5fb948124",
+      "overall_score": 0.0,
+      "confidence": 0.0,
+      "factors": [],
+      "conflict_of_interest": false,
+      "conflict_details": null,
+      "news_articles": [],
+      "calculated_at": "2026-05-12T18:03:10.461316"
+    },
+    "cached_news": [],
+    "alert_on_sanctions": true,
+    "alert_on_news": true,
+    "alert_webhook_url": null
+  }
+}
